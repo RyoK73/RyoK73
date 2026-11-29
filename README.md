@@ -23,12 +23,6 @@
 
 **Follow me, if you want to receive my latest activity.**
 
-## In development
-
-- [like-so](https://github.com/RyoK73/like-so)
-
----
-
 <!--ヘビ-->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RyoK73/RyoK73/output/snake-dark.svg">
